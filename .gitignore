@@ -1,0 +1,45 @@
+# Dependencies
+node_modules/
+vendor/
+
+# Environment
+.env
+.env.*
+*.env
+backend/.env
+frontend/.env
+mobile/.env
+
+# Portable Runtimes
+php_runtime/
+backend/php_runtime/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Laravel
+storage/*.key
+storage/framework/cache/*
+storage/framework/sessions/*
+storage/framework/views/*
+storage/logs/*
+bootstrap/cache/*
+
+# SQLite
+*.sqlite
+*.sqlite-journal
+
+# Build
+/frontend/dist/
+/frontend/build/
+
+# Misc
+npm-debug.log
+yarn-error.log

@@ -1,0 +1,10 @@
+{
+  "name": "aero-wms",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "cd frontend && npm run build && cd ../backend && .\\php_runtime\\php.exe -c .\\php_runtime\\php.ini artisan serve --port=8001",
+    "start": "cd backend && .\\php_runtime\\php.exe -c .\\php_runtime\\php.ini artisan serve --port=8001",
+    "build": "cd frontend && npm run build"
+  }
+}
